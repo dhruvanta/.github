@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Shops on a neighborhood street</title>
+  <desc id="description">A print shop and a small store sit side by side under striped awnings.</desc>
+  <rect width="1200" height="320" rx="28" fill="#112538"/>
+
+  <!-- Evening sky and distant rooftops -->
+  <circle cx="600" cy="165" r="126" fill="#24475b"/>
+  <circle cx="600" cy="165" r="104" fill="none" stroke="#31586a" stroke-width="1.5"/>
+  <circle cx="599" cy="89" r="29" fill="#ffca64"/>
+  <g fill="none" stroke="#6a8d97" stroke-width="2" stroke-linecap="round">
+    <path d="M88 92h82m-54-8h28m60 42h58m704-38h96m-31-8h54m-83 59h40"/>
+    <path d="M190 64v12m-6-6h12m760-13v12m-6-6h12" stroke="#ffca64"/>
+  </g>
+  <path d="M84 258v-45h66v-21h47v-34h62v100m670 0v-83h47v21h60v28h80v34" fill="#193448"/>
+  <path d="M112 227h16m32-19h14m26-32h10m780 38h21m47 26h25" stroke="#31586a" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Sidewalk -->
+  <path d="M112 256h976l58 32H54z" fill="#24475b"/>
+  <path d="M54 288h1092M150 275h226m53 0h300m62 0h261" fill="none" stroke="#416476" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="#416476" stroke-width="2">
+    <path d="m221 257-25 31m171-31-14 31m167-31-5 31m166-31 5 31m149-31 16 31m139-31 25 31"/>
+  </g>
+
+  <!-- Print shop -->
+  <rect x="260" y="111" width="326" height="148" rx="3" fill="#fff5df"/>
+  <path d="M561 116h25v143h-25z" fill="#e9b984"/>
+  <path d="M252 111h342v13H252z" fill="#65e1bf"/>
+  <path d="M269 89h308v22H269z" fill="#418c84"/>
+  <rect x="345" y="79" width="155" height="49" rx="10" fill="#112538" stroke="#65e1bf" stroke-width="3"/>
+  <g transform="translate(398 86)" stroke="#65e1bf" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 13V1h23v12m4 18h7V13H3v18h8" fill="none"/>
+    <path d="M13 24h23v14H13z" fill="#65e1bf"/>
+    <path d="M17 29h15m-15 4h9" stroke="#112538" stroke-width="1.8"/>
+    <path d="M39 19h3"/>
+  </g>
+  <rect x="280" y="152" width="162" height="90" rx="2" fill="#24475b"/>
+  <rect x="287" y="160" width="148" height="73" rx="2" fill="#315f68"/>
+  <path d="m287 221 63-61h20l-75 73h-8zm108-61h17l-57 73h-16z" fill="#4a7881"/>
+  <path d="M359 160v73" stroke="#24475b" stroke-width="4"/>
+  <!-- Paper on display -->
+  <g transform="rotate(-10 338 198)">
+    <rect x="311" y="176" width="36" height="47" rx="2" fill="#112538"/>
+    <rect x="308" y="172" width="36" height="47" rx="2" fill="#fff5df"/>
+    <path d="M315 183h21m-21 6h17m-17 6h21m-21 6h13" stroke="#418c84" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <path d="M380 187h36v33h-36z" fill="#ffca64"/>
+  <path d="m384 213 10-12 6 7 5-5 7 10z" fill="#24475b"/>
+  <circle cx="405" cy="195" r="3" fill="#24475b"/>
+  <path d="M277 235h169v7H277z" fill="#418c84"/>
+  <rect x="462" y="153" width="87" height="107" rx="2" fill="#24475b"/>
+  <rect x="469" y="160" width="73" height="96" rx="2" fill="#418c84"/>
+  <path d="M476 166h59v64h-59z" fill="#112538"/>
+  <path d="m476 210 44-44h13l-57 57z" fill="#315f68"/>
+  <path d="M527 225v12" stroke="#fff5df" stroke-width="3" stroke-linecap="round"/>
+  <path d="M451 260h111v5H451z" fill="#6a8d97"/>
+  <!-- Print shop awning -->
+  <path d="M268 127h309l13 23H252z" fill="#65e1bf"/>
+  <path d="M292 127h23l-6 23h-24zm47 0h24l-2 23h-25zm48 0h24v23h-25zm47 0h24l4 23h-25zm48 0h24l7 23h-26zm47 0h24l11 23h-26z" fill="#fff5df"/>
+  <path d="M252 150h338v10H252z" fill="#418c84"/>
+  <path d="M285 150h24v10h-24zm51 0h25v10h-25zm50 0h25v10h-25zm51 0h25v10h-25zm50 0h26v10h-26zm51 0h26v10h-26z" fill="#ddc9a9"/>
+
+  <!-- Retail storefront -->
+  <rect x="616" y="104" width="326" height="155" rx="3" fill="#ffcf94"/>
+  <path d="M616 118h18v141h-18z" fill="#e5a87c"/>
+  <path d="M607 102h344v14H607z" fill="#ff826d"/>
+  <path d="M624 73h309v30H624z" fill="#b95950"/>
+  <path d="M636 85h55m176 0h54" stroke="#e0896d" stroke-width="3" stroke-linecap="round"/>
+  <rect x="703" y="61" width="153" height="60" rx="12" fill="#112538" stroke="#ff826d" stroke-width="3"/>
+  <g transform="translate(752 68)" stroke="#ffca64" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M8 20h40l-4 23H12z" fill="#ffca64"/>
+    <path d="m18 20 8-15m12 15L30 5" fill="none"/>
+    <path d="M21 26v10m7-10v10m7-10v10" stroke="#112538"/>
+  </g>
+  <rect x="635" y="145" width="80" height="114" rx="2" fill="#112538"/>
+  <rect x="642" y="153" width="66" height="103" rx="2" fill="#b95950"/>
+  <path d="M649 157h52v74h-52z" fill="#24475b"/>
+  <path d="m649 200 32-43h12l-44 58z" fill="#416476"/>
+  <path d="M696 225v10" stroke="#fff5df" stroke-width="3" stroke-linecap="round"/>
+  <path d="M626 259h97v6h-97z" fill="#6a8d97"/>
+  <rect x="731" y="145" width="190" height="98" rx="2" fill="#112538"/>
+  <rect x="737" y="153" width="178" height="84" rx="2" fill="#315f68"/>
+  <path d="m737 216 61-63h16l-77 80zm102-63h18l-64 84h-16z" fill="#4a7881"/>
+  <path d="M742 194h168m-168 36h168" stroke="#112538" stroke-width="4"/>
+  <g>
+    <path d="M748 181h17v11h-17z" fill="#ff826d"/>
+    <path d="M768 172h11v20h-11zm33 4h15v16h-15z" fill="#fff5df"/>
+    <path d="M782 177h16v15h-16z" fill="#ffca64"/>
+    <path d="M845 169h15v23h-15z" fill="#65e1bf"/>
+    <path d="M864 178h17v14h-17zm21-6h15v20h-15z" fill="#ff826d"/>
+    <path d="M749 210h19v18h-19zm115 2h18v16h-18z" fill="#ffca64"/>
+    <path d="M773 217h24v11h-24zm70-11h16v22h-16z" fill="#65e1bf"/>
+    <path d="M801 206h14v22h-14zm85 13h20v9h-20z" fill="#fff5df"/>
+    <path d="M825 152v85" stroke="#112538" stroke-width="4"/>
+  </g>
+  <path d="M727 237h198v7H727z" fill="#b95950"/>
+  <!-- Store awning -->
+  <path d="M621 121h317l13 23H607z" fill="#ff826d"/>
+  <path d="M649 121h25l-7 23h-26zm50 0h25l-3 23h-26zm49 0h24v23h-26zm49 0h24l3 23h-26zm50 0h24l6 23h-26zm49 0h24l10 23h-27z" fill="#fff5df"/>
+  <path d="M607 144h344v10H607z" fill="#b95950"/>
+  <path d="M641 144h26v10h-26zm54 0h26v10h-26zm51 0h26v10h-26zm52 0h26v10h-26zm53 0h26v10h-26zm52 0h27v10h-27z" fill="#ddc9a9"/>
+
+  <!-- Planters and street details -->
+  <g>
+    <ellipse cx="228" cy="265" rx="31" ry="5" fill="#112538"/>
+    <path d="M228 242v-67" stroke="#fff5df" stroke-width="3" stroke-linecap="round"/>
+    <path d="M227 223c-23-2-30-12-29-28 17 0 31 10 29 28zm2-12c1-15 11-25 29-27 1 14-8 24-29 27zm-2-15c-13-10-15-23-8-36 12 8 16 21 8 36z" fill="#65e1bf"/>
+    <path d="M209 236h37l-6 28h-25z" fill="#ff826d"/>
+    <path d="M205 235h45v6h-45z" fill="#ffb08a"/>
+  </g>
+  <g>
+    <ellipse cx="976" cy="263" rx="32" ry="6" fill="#112538"/>
+    <path d="M976 236v-51" stroke="#fff5df" stroke-width="3" stroke-linecap="round"/>
+    <path d="M975 222c-20-3-27-12-26-24 15-1 26 9 26 24zm2-8c4-12 14-19 28-18-2 13-12 18-28 18zm-1-12c-9-11-8-24 2-33 9 10 9 22-2 33z" fill="#65e1bf"/>
+    <path d="M959 232h35l-6 29h-23z" fill="#ffca64"/>
+    <path d="M955 230h43v6h-43z" fill="#fff5df"/>
+  </g>
+  <g stroke="#fff5df" stroke-width="2.5" stroke-linejoin="round">
+    <path d="m298 254-6 22m25-22 6 22" fill="none"/>
+    <path d="m298 244 20 0 5 23h-29z" fill="#112538"/>
+    <path d="M301 251h13m-14 6h11" stroke="#65e1bf" stroke-linecap="round"/>
+  </g>
+  <path d="M845 249h45m-39 0v15m33-15v15" fill="none" stroke="#b95950" stroke-width="4" stroke-linecap="round"/>
+  <path d="M154 248v-62q0-12 12-12h7m867 74v-62q0-12-12-12h-7" fill="none" stroke="#6a8d97" stroke-width="3" stroke-linecap="round"/>
+  <path d="M165 182a10 10 0 0 1 20 0zm844 0a10 10 0 0 1 20 0z" fill="#ffca64"/>
+</svg>
